@@ -26,7 +26,7 @@ This repository was created as part of the Quantitative Internship trial project
 ├── data/                       # CSV snapshots used for quick demos & unit tests
 ├── OFI.ipynb                   # End‑to‑end notebook: load → compute → visualise
 ├── requirements.txt            # Exact Python deps (NumPy, pandas, scikit‑learn)
-├── LICENSE.txt                 # MIT license
+├── LICENSE.txt                 # MIT + NO CLAUDE (MITNC-1.0)
 ├── additional_question_writeup.pdf  # Short answers to the Blockhouse trial questions
 └── README.md                   # You’re reading it
 
@@ -86,6 +86,6 @@ This repository was created as part of the Quantitative Internship trial project
 
 ## License & Acknowledgements
 
-* **License**: MIT
+* [MIT + NO CLAUDE (MITNC-1.0)](LICENSE.txt) covers the original analysis, code and writing. Third-party data and materials retain their own terms.
 * Based on research by Cont, Cucuringu & Zhang (2023).
 * Developed for the Blockhouse Quant Internship Trial.
